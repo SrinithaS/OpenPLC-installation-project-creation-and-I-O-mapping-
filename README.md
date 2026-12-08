@@ -74,20 +74,20 @@ The exact address syntax and target mapping are platform-dependent; use the I/O 
 ### 1. Ladder Logic Program Creation
 
 The basic Ladder Logic rung was created in OpenPLC Editor by connecting a digital input contact to an output coil.
-
-![OpenPLC Implementation](Results/17305fab-2eac-48e0-942b-2c143d0c14b2.webp)
+<img width="1913" height="998" alt="17305fab-2eac-48e0-942b-2c143d0c14b2" src="https://github.com/user-attachments/assets/e3579c35-4a35-4d4e-ab64-55390e69a9ed" />
 
 ### 2. PLC Program Execution
 
 The program was executed, and the energized Ladder Logic rung was observed in the OpenPLC Editor.
 
-![PLC Execution](Results/02-PLC-Execution.webp)
+<img width="1000" height="525" alt="download" src="https://github.com/user-attachments/assets/42d734d1-f375-496a-992e-9b7af1a396d8" />
 
 ### 3. Input Status Verification
 
 The debugger was used to monitor the input variable during program execution. The input status was observed as TRUE.
 
-![Input Status Verification](Results/03-Input-Status-Verification.webp)
+<img width="1905" height="1006" alt="e92d7f8d-076a-484e-b44a-e0f80f38a27e" src="https://github.com/user-attachments/assets/dd989118-6ab6-4d82-9d08-06f9ed63f4ce" />
+
 
 ## Result
 The student successfully creates, maps and tests a basic OpenPLC program.
