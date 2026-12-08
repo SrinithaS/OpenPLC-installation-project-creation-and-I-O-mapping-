@@ -75,7 +75,7 @@ The exact address syntax and target mapping are platform-dependent; use the I/O 
 
 The basic Ladder Logic rung was created in OpenPLC Editor by connecting a digital input contact to an output coil.
 
-
+![OpenPLC Implementation](Results/17305fab-2eac-48e0-942b-2c143d0c14b2.webp)
 
 ### 2. PLC Program Execution
 
